@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # 🎉 Community Events - API Backend
 
@@ -212,3 +213,4 @@ Nuestro tablero en Trello contiene las columnas:
 
 
 **Desarrollado con ❤️**
+
